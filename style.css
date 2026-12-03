@@ -1,0 +1,389 @@
+* {
+  box-sizing:border-box
+}
+ :root {
+  color-scheme:dark;
+  --accent:#8bd8ff;
+  --muted:#a9b6ca
+}
+ body {
+  margin:0;
+  background:radial-gradient(ellipse at 80% 10%,#17253b 0,transparent 45%),#080b12;
+  color:#f4f7ff;
+  font-family:Arial,sans-serif;
+  line-height:1.6;
+  min-height:100vh
+}
+ header,main,footer {
+  max-width:1180px;
+  margin:auto;
+  padding:24px 32px
+}
+ header {
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  gap:24px;
+  border-bottom:1px solid #27354a
+}
+ a {
+  color:var(--accent)
+}
+ .brand {
+  color:white;
+  text-decoration:none;
+  font-weight:800;
+  letter-spacing:3px;
+  white-space:nowrap
+}
+.brand small {
+  display:block;
+  font-size:9px;
+  letter-spacing:4px;
+  color:var(--muted)
+}
+ nav {
+  display:flex;
+  gap:20px;
+  flex-wrap:wrap
+}
+ nav a {
+  color:var(--muted);
+  text-decoration:none;
+  font-size:14px
+}
+ nav a[aria-current],nav a:hover {
+  color:white;
+  text-decoration:underline;
+  text-underline-offset:7px
+}
+ h1 {
+  font-size:clamp(42px,7vw,92px);
+  line-height:1.02;
+  letter-spacing:-.055em;
+  margin:16px 0 24px
+}
+ h1 span {
+  color:var(--accent)
+}
+ h2 {
+  line-height:1.2
+}
+ p {
+  max-width:75ch
+}
+.eyebrow,small {
+  letter-spacing:2px;
+  color:var(--accent);
+  font-size:12px
+}
+.hero {
+  min-height:480px;
+  display:grid;
+  grid-template-columns:1fr 1fr;
+  align-items:center;
+  gap:30px
+}
+.hero p {
+  color:var(--muted);
+  max-width:440px
+}
+.earth,.planet-art {
+  aspect-ratio:1;
+  border-radius:50%;
+  background:radial-gradient(circle at 28% 24%,#d9f3ff,transparent 25%),radial-gradient(ellipse at 35% 65%,#6b967b 0 12%,transparent 25%),radial-gradient(circle at 35% 35%,#4087c5,#17385e 55%,#03060e 82%);
+  box-shadow:0 0 60px #4aa8ff33,inset -20px -15px 40px #0009;
+  width:min(100%,380px);
+  margin:auto
+}
+.button,button {
+  display:inline-block;
+  background:var(--accent);
+  color:#08111c;
+  border:0;
+  border-radius:8px;
+  padding:12px 20px;
+  font:inherit;
+  font-weight:bold;
+  text-decoration:none;
+  cursor:pointer
+}
+.secondary {
+  background:#253349;
+  color:white
+}
+button:disabled {
+  opacity:.5;
+  cursor:default
+}
+button:focus-visible,a:focus-visible,select:focus-visible,input:focus-visible {
+  outline:3px solid #fff;
+  outline-offset:4px
+}
+.tiles {
+  display:grid;
+  grid-template-columns:repeat(3,1fr);
+  gap:16px
+}
+.tiles a,.panel {
+  background:#111a28;
+  border:1px solid #2b3a50;
+  border-radius:16px;
+  padding:24px;
+  color:inherit;
+  text-decoration:none
+}
+.tiles a:hover {
+  border-color:var(--accent)
+}
+.panel {
+  margin:24px 0
+}
+.planet-buttons,.controls {
+  display:flex;
+  flex-wrap:wrap;
+  gap:12px;
+  align-items:end
+}
+.planet-buttons button {
+  background:#1d2b40;
+  color:white
+}
+.planet-buttons button[aria-pressed=true] {
+  background:var(--accent);
+  color:#08111c
+}
+.planet-panel {
+  display:grid;
+  grid-template-columns:1fr 2fr;
+  gap:32px;
+  align-items:center
+}
+.planet-art {
+  width:min(100%,230px)
+}
+.stats {
+  display:grid;
+  grid-template-columns:repeat(3,1fr);
+  gap:12px
+}
+.stats div {
+  background:#1c293a;
+  padding:12px;
+  border-radius:8px
+}
+.stats strong {
+  display:block;
+  font-size:20px
+}
+.muted,footer {
+  color:var(--muted);
+  font-size:14px
+}
+label {
+  display:grid;
+  gap:6px
+}
+select,input {
+  font:inherit;
+  padding:10px;
+  background:#1c293a;
+  border:1px solid #52617a;
+  border-radius:8px;
+  color:white
+}
+table {
+  width:100%;
+  border-collapse:collapse;
+  margin-top:20px
+}
+th,td {
+  text-align:left;
+  padding:10px;
+  border-bottom:1px solid #34435a
+}
+#apodMedia img {
+  max-width:100%;
+  max-height:600px;
+  border-radius:10px
+}
+#answers {
+  display:grid;
+  gap:10px;
+  margin:20px 0
+}
+#answers button {
+  text-align:left;
+  background:#26354a;
+  color:white
+}
+#answers .correct {
+  background:#205c42
+}
+#answers .wrong {
+  background:#843c42
+}
+.quiz {
+  max-width:760px
+}
+footer {
+  border-top:1px solid #27354a;
+  margin-top:40px
+}
+[hidden] {
+  display:none!important
+}
+@media(max-width:700px) {
+  header {
+  align-items:flex-start;
+  flex-direction:column
+}
+header,main,footer {
+  padding:20px
+}
+nav {
+  gap:12px
+}
+.hero,.planet-panel,.tiles {
+  grid-template-columns:1fr
+}
+.hero {
+  padding:20px 0
+}
+.earth {
+  width:220px
+}
+.stats {
+  grid-template-columns:1fr
+}
+th,td {
+  padding:6px;
+  font-size:13px
+}
+
+}
+
+body { background: #03050d; }
+header { position: relative; z-index: 2; }
+.hero { display: block; min-height: 0; padding: 40px 0 20px; }
+.hero h1 br { display: none; }
+.hero h1 { font-size: clamp(48px, 9vw, 112px); }
+.orbit-stage { position: relative; isolation: isolate; overflow: hidden; height: clamp(560px, 66vw, 760px); border: 1px solid #34405b; border-radius: 24px; background: #02030a; margin: 24px 0; }
+#galaxy, #orbits { position: absolute; inset: 0; width: 100%; height: 100%; }
+#galaxy { z-index: -1; }
+.orbit-heading { position: absolute; top: 22px; left: 24px; pointer-events: none; }
+.orbit-heading h2 { margin: 4px 0; font-size: clamp(20px, 4vw, 34px); }
+.orbit-planet { position: absolute; transform: translate(-50%, -50%); background: none; color: white; padding: 0; width: 48px; height: 48px; display: grid; place-items: center; border-radius: 50%; }
+.orbit-planet .sphere { display: block; border-radius: 50%; width: var(--diameter); height: var(--diameter); background: radial-gradient(circle at 27% 23%, #ffffff66, transparent 32%), repeating-linear-gradient(12deg, transparent 0 4px, #0002 5px 7px), radial-gradient(circle at 35% 35%, var(--planet), #060810 95%); box-shadow: 0 0 14px var(--planet); }
+.orbit-planet[data-index="5"] .sphere::after { content: ''; position: absolute; width: 48px; height: 13px; border: 3px solid #c7b18b; border-radius: 50%; top: 17px; left: 0; transform: rotate(-22deg); }
+.orbit-planet:hover .sphere, .orbit-planet:focus-visible .sphere { outline: 2px solid white; outline-offset: 4px; }
+.orbit-planet .planet-label { position: absolute; top: 43px; font-size: 10px; text-shadow: 0 1px 4px black; white-space: nowrap; }
+.orbit-controls { position: absolute; bottom: 98px; left: 20px; display: flex; gap: 10px; align-items: center; }
+.orbit-controls label { display: flex; align-items: center; gap: 6px; }
+.orbit-controls button, .orbit-controls select { font-size: 12px; padding: 8px; }
+.orbit-info { position: absolute; bottom: 30px; left: 20px; right: 20px; padding: 10px 14px; background: #080f20e8; border: 1px solid #526582; border-radius: 10px; font-size: 13px; min-height: 54px; }
+.orbit-note { position: absolute; bottom: 8px; left: 20px; font-size: 9px; letter-spacing: 0; }
+@media(max-width: 600px) { .orbit-stage { height: 570px; } .orbit-heading { left: 12px; } .orbit-planet .planet-label { font-size: 9px; } }
+
+
+
+/* =================================
+   IMMERSIVE SPACE BACKGROUND
+   ================================= */
+
+body {
+    background: #02030a;
+    isolation: isolate;
+}
+
+#spaceBackground {
+    position: fixed;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    z-index: -1;
+    pointer-events: none;
+}
+
+header, main, footer {
+    position: relative;
+    z-index: 1;
+}
+
+/* Transparent glass panels */
+
+.panel,
+.tiles a {
+    background: rgba(10, 18, 35, 0.78);
+    backdrop-filter: blur(12px);
+    border: 1px solid rgba(140, 180, 255, 0.22);
+}
+
+header {
+    background: rgba(3, 6, 15, 0.35);
+    backdrop-filter: blur(10px);
+}
+
+/* Cinematic homepage */
+
+.hero {
+    min-height: 65vh;
+}
+
+    .hero h1 {
+        text-shadow: 0 0 45px rgba(100, 160, 255, 0.25);
+    }
+
+    .hero p {
+        color: #d1dded;
+    }
+
+.button {
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+
+    .button:hover {
+        transform: translateY(-3px);
+        box-shadow: 0 0 30px rgba(139, 216, 255, 0.45);
+    }
+
+@media (max-width: 700px) {
+    .hero {
+        min-height: 55vh;
+    }
+}
+
+/* Cinematic nebula background */
+
+#spaceBackground {
+    position: fixed;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    z-index: -1;
+    pointer-events: none;
+}
+
+body {
+    background: #08030e;
+    isolation: isolate;
+}
+
+.hero h1 {
+    text-shadow: 0 0 40px rgba(255, 90, 150, 0.35), 0 0 80px rgba(180, 50, 150, 0.25);
+}
+
+.hero p {
+    color: #f1e0eb;
+}
+
+header {
+    background: rgba(10, 3, 17, 0.35);
+    backdrop-filter: blur(12px);
+}
+
+.hero .button {
+    background: linear-gradient( 120deg, #ff91b9, #c38bff );
+    color: #180a18;
+    box-shadow: 0 0 25px rgba(255, 90, 150, 0.3);
+}

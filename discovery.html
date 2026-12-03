@@ -1,0 +1,196 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1">
+
+    <title>NASA Discovery | Cosmos</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <script defer src="script.js?v=5"></script>
+    <script defer src="orbit.js?v=5"></script>
+    <script defer src="background.js?v=5"></script>
+
+</head>
+
+<body>
+
+    <!-- Website navigation -->
+
+    <header>
+
+        <a class="brand" href="index.html">
+            ✦ COSMOS
+            <small>BEYOND EARTH</small>
+        </a>
+
+        <nav aria-label="Main navigation">
+
+            <a href="index.html">
+                Home
+            </a>
+
+            <a href="explorer.html">
+                Solar System
+            </a>
+
+            <a href="discovery.html" aria-current="page">
+                NASA Discovery
+            </a>
+
+            <a href="quiz.html">
+                Space Challenge
+            </a>
+
+        </nav>
+
+    </header>
+
+
+    <!-- Main discovery section -->
+
+    <main>
+
+        <p class="eyebrow">
+            02 / DISCOVER
+        </p>
+
+        <h1>
+            A universe of discoveries<span>.</span>
+        </h1>
+
+        <p>
+            Discover real astronomical imagery from
+            NASA's Image and Video Library.
+        </p>
+
+
+        <section class="panel">
+
+            <div class="controls">
+
+                <label>
+
+                    Explore the universe
+
+                    <select id="apodDate">
+
+                        <option value="Milky Way">
+                            Milky Way
+                        </option>
+
+                        <option value="Nebula">
+                            Nebulae
+                        </option>
+
+                        <option value="Black Hole">
+                            Black Holes
+                        </option>
+
+                        <option value="James Webb">
+                            James Webb Telescope
+                        </option>
+
+                        <option value="Saturn">
+                            Saturn
+                        </option>
+
+                        <option value="Mars">
+                            Mars
+                        </option>
+
+                        <option value="Earth">
+                            Earth
+                        </option>
+
+                        <option value="Galaxy">
+                            Galaxies
+                        </option>
+
+                    </select>
+
+                </label>
+
+                <button id="loadApod">
+                    Retrieve discovery
+                </button>
+
+            </div>
+
+
+            <!-- API status message -->
+
+            <p id="apodStatus" role="status">
+                Select a topic to discover the universe.
+            </p>
+
+
+            <!-- NASA API results -->
+
+            <article id="apodResult" hidden>
+
+                <h2 id="apodTitle"></h2>
+
+                <p class="muted" id="apodMeta"></p>
+
+                <div id="apodMedia"></div>
+
+                <p id="apodExplanation"></p>
+
+            </article>
+
+
+            <!-- NASA source information -->
+
+            <p class="muted">
+
+                Source:
+
+                <a href="https://images.nasa.gov/"
+                   target="_blank"
+                   rel="noopener">
+
+                    NASA Image and Video Library
+
+                </a>
+
+                — Real astronomical imagery retrieved
+                through NASA's API.
+
+            </p>
+
+            <p>
+
+                <a href="https://apod.nasa.gov/"
+                   id="archiveLink"
+                   target="_blank"
+                   rel="noopener">
+
+                    Open official NASA archive
+
+                </a>
+
+            </p>
+
+        </section>
+
+    </main>
+
+
+    <!-- Footer -->
+
+    <footer>
+
+        COSMOS — Beyond Earth · DG8002 · Harry Mann
+
+    </footer>
+
+</body>
+
+</html>
