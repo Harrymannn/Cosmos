@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8" />
+    <meta content="width=device-width, initial-scale=1" name="viewport" />
+    <title>
+        Solar System | Cosmos
+    </title>
+    <link href="style.css" rel="stylesheet" />
+    <script defer src="script.js?v=5"></script>
+    <script defer src="orbit.js?v=5"></script>
+    <script defer src="background.js?v=5"></script>
+</head>
+ <body>
+  <header>
+   <a class="brand" href="index.html">
+    ✦ COSMOS
+    <small>
+     BEYOND EARTH
+    </small>
+   </a>
+   <nav aria-label="Main navigation">
+    <a href="index.html">
+     Home
+    </a>
+    <a aria-current="page" href="explorer.html">
+     Solar System
+    </a>
+    <a href="discovery.html">
+     NASA Discovery
+    </a>
+    <a href="quiz.html">
+     Space Challenge
+    </a>
+   </nav>
+  </header>
+  <main>
+   <p class="eyebrow">
+    01 / EXPLORE
+   </p>
+   <h1>
+    Our solar system
+    <span>
+     .
+    </span>
+   </h1>
+   <p>
+    Select a planet to explore its characteristics. Illustrations are stylized and not to scale.
+   </p>
+   <section aria-label="Interactive solar system" class="orbit-stage">
+    <canvas aria-hidden="true" id="galaxy">
+    </canvas>
+    <div class="orbit-heading">
+     <small>
+      LIVE ORBITAL ILLUSTRATION
+     </small>
+     <h2>
+      Eight worlds. One star.
+     </h2>
+    </div>
+    <div id="orbits">
+    </div>
+    <div class="orbit-controls">
+     <button id="pauseOrbit">
+      Pause orbits
+     </button>
+     <label>
+      Speed
+      <select id="orbitSpeed">
+       <option value="0.5">
+        0.5×
+       </option>
+       <option selected="" value="1">
+        1×
+       </option>
+       <option value="2">
+        2×
+       </option>
+      </select>
+     </label>
+    </div>
+    <div aria-live="polite" class="orbit-info" id="orbitInfo">
+     Select a moving planet to discover its world.
+    </div>
+    <small class="orbit-note">
+     Illustrative sizes, distances and speeds · Hover or focus to pause
+    </small>
+   </section>
+   <div class="planet-buttons" id="planetButtons">
+   </div>
+   <section class="panel planet-panel">
+    <div aria-hidden="true" class="planet-art" id="planetArt">
+    </div>
+    <div>
+     <h2 id="planetName">
+     </h2>
+     <p id="planetDescription">
+     </p>
+     <div class="stats" id="planetStats">
+     </div>
+    </div>
+   </section>
+   <section class="panel">
+    <h2>
+     Compare two worlds
+    </h2>
+    <div class="controls">
+     <label>
+      First planet
+      <select id="firstPlanet">
+      </select>
+     </label>
+     <label>
+      Second planet
+      <select id="secondPlanet">
+      </select>
+     </label>
+    </div>
+    <div aria-live="polite" id="comparison">
+    </div>
+    <p class="muted">
+     Approximate values; temperature definitions differ between rocky planets and giant planets. Source:
+     <a href="https://nssdc.gsfc.nasa.gov/planetary/factsheet/">
+      NASA planetary fact sheet
+     </a>
+     .
+    </p>
+   </section>
+  </main>
+  <footer>
+   COSMOS — Beyond Earth · DG8002 · Harry Mann
+  </footer>
+ </body>
+</html>
